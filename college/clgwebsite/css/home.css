@@ -1,0 +1,104 @@
+
+.navb{
+    background-color: hsl(54, 100%, 50%);
+    color: black;
+    text-align: center;
+    padding: 5px;
+    
+}
+.navb ul{
+list-style: none;
+display: flex;
+gap: 30px;
+justify-content: end;
+
+}
+.navb ul li a{
+text-decoration: none;
+font-size: 16px;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+padding: 8px 15px;
+}
+.navb ul li a:hover{
+    color: white;
+    text-decoration: underline;
+    background-color: rgba(255, 208, 0, 0.719);
+
+}
+ h1{
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
+.main-content{
+    display: flex;
+    gap: 30px;
+    font-size: larger;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+ .txt {
+  flex: 1;
+  font-size: 18px;
+  line-height: 1.7;
+  text-align: justify;
+}
+.ig{
+  flex: 1;
+  max-width: 50%;
+}
+.ig img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.foot{
+  display: flex;
+  gap: 120px;
+  padding: 20px;
+  background-color: rgb(1, 10, 48);
+  color: white;
+}
+.link1 h2{
+  color: yellow;
+  text-decoration: underline;
+}
+.link1 p{
+  font-size: larger;
+  text-align: left;
+}
+.link2 h2{
+  color: yellow;
+  text-decoration: underline;
+}
+.link2 p{
+  font-size: larger;
+  text-align: left;
+}
+.link3 h2{
+  color: yellow;
+  text-decoration: underline;
+}
+.link3 p{
+  font-size: larger;
+  text-align: left;
+}
+.link4 h2{
+  color: yellow;
+  text-decoration: underline;
+}
+.link4 p{
+  font-size: larger;
+  text-align: left;
+}
+.link5 p{
+  font-size: larger;
+  text-align: center;
+  background-color: rgb(1, 6, 29);
+  color: white;
+  margin: 0%;
+  min-width: auto;
+}

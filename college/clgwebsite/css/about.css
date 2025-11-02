@@ -1,0 +1,142 @@
+.navb{
+    background-color: hsl(54, 100%, 50%);
+    color: black;
+    text-align: center;
+    padding: 5px;
+    
+}
+.navb ul{
+list-style: none;
+display: flex;
+gap: 30px;
+justify-content: end;
+
+}
+.navb ul li a{
+text-decoration: none;
+font-size: 16px;
+font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif ;
+padding: 8px 15px;
+}
+.navb ul li a:hover{
+    color: white;
+    text-decoration: underline;
+    background-color: rgba(255, 208, 0, 0.719);
+
+}
+ h1{
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
+.abt{
+    display: flex;
+    justify-content:space-between;
+    align-items: flex-start;
+  gap: 40px;
+  padding: 40px 60px;
+  background-color: #fff;
+}
+.abtleft, .abtright{
+width: 40%;
+
+}
+.abtleft h1, .abtright h1{
+font-size: 24px;
+color: #222;
+text-decoration: underline;
+}
+.abtleft p, .abtright li{
+  color: #333;
+  font-size: 21px;
+  line-height: 1.6;
+
+
+}
+ .abtright li{
+  list-style-type:circle;
+ }
+.msg{
+  display: flex;
+  flex-direction: column;
+  gap: 80px;
+  padding: 60px 0 ;
+  width: 100%;
+
+}
+.chair,.prin{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+  max-width: 1200px;
+  padding: 0 40px;
+  margin:0 auto ;
+}
+.chair img, .prin img {
+  width: 45%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+.chair h3, .prin h3 {
+  margin-bottom: 15px;
+  font-size: 28px;
+  font-weight: bold;
+}
+.chair p, .prin p {
+  text-align: justify;
+  line-height: 1.7;
+  font-size: 18px;
+}
+.chair .text, .prin .text{
+    width: 55%;
+}
+.foot{
+  display: flex;
+  gap: 120px;
+  padding: 20px;
+  background-color: rgb(1, 10, 48);
+  color: white;
+}
+.link1 h2{
+  color: yellow;
+  text-decoration: underline;
+}
+.link1 p{
+  font-size: larger;
+  text-align: left;
+}
+.link2 h2{
+  color: yellow;
+  text-decoration: underline;
+}
+.link2 p{
+  font-size: larger;
+  text-align: left;
+}
+.link3 h2{
+  color: yellow;
+  text-decoration: underline;
+}
+.link3 p{
+  font-size: larger;
+  text-align: left;
+}
+.link4 h2{
+  color: yellow;
+  text-decoration: underline;
+}
+.link4 p{
+  font-size: larger;
+  text-align: left;
+}
+.link5 p{
+  font-size: larger;
+  text-align: center;
+  background-color: rgb(1, 6, 29);
+  color: white;
+  margin: 0%;
+  min-width: auto;
+}
